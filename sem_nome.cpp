@@ -14,7 +14,7 @@ int main() {
         soma = soma + numero[N] * numero[N];
     }
 
-        cout << "a soma destes 10 valores da: " << soma;
+        cout << "a soma destes 10 valores da: " << soma << "\n";
 
 
 
